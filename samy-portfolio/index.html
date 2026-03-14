@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samy | Premium Web Development & Digital Solutions Agency</title>
+    <meta name="description" content="Elevate your brand with high-performance, minimalist web experiences. Specializing in premium web development, custom UI/UX design, and zero-latency performance optimization.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://samy-agency.com/">
+    <meta property="og:title" content="Samy | Premium Web Development & Digital Solutions Agency">
+    <meta property="og:description" content="Elevate your brand with high-performance, minimalist web experiences. We build digital solutions for the $100K agency standard.">
+    <meta property="og:image" content="https://samy-agency.com/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://samy-agency.com/">
+    <meta property="twitter:title" content="Samy | Premium Web Development & Digital Solutions Agency">
+    <meta property="twitter:description" content="Elevate your brand with high-performance, minimalist web experiences. Premium web development and custom UI/UX design.">
+    <meta property="twitter:image" content="https://samy-agency.com/images/og-image.jpg">
+
+    <!-- Performance: Preload Critical Assets -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" as="style">
+    
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+    <div id="top-sentinel" style="position: absolute; top: 50px; left: 0; width: 1px; height: 1px; pointer-events: none; opacity: 0;"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo-placeholder">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="nav-logo-svg">
+                    <path d="M9 10L5 16L9 22" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M23 10L27 16L23 22" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M13 13H17C18.1046 13 19 13.8954 19 15V15C19 16.1046 18.1046 17 17 17H15C13.8954 17 13 17.8954 13 19V19C13 20.1046 13.8954 21 15 21H19" stroke="var(--text-primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                SAMY<span>.</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="toggleCart()" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <a href="#contact" class="btn-premium">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <span class="section-eyebrow">Welcome to the Future</span>
+                    <h1>Crafting <span class="text-accent">Excellence</span> Through Code.</h1>
+                    <p>I help visionary brands stand out by building high-performance, minimalist, and ultra-fast web experiences.</p>
+                    <div class="cta-group">
+                        <a href="#services" class="btn-premium">View Services</a>
+                        <a href="#about" class="btn-outline">My Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Ticker -->
+        <section class="tech-stack">
+            <div class="tech-stack-container">
+                <div class="ticker-wrapper">
+                    <div class="ticker-item">HTML5 • CSS3 • JAVASCRIPT • REACT • NEXT.JS • FIGMA • GSAP</div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="ticker-item">HTML5 • CSS3 • JAVASCRIPT • REACT • NEXT.JS • FIGMA • GSAP</div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="section">
+            <div class="container">
+                <div class="reveal">
+                    <h2 class="section-title">From the Gym Floor to <span class="text-accent">Growth Engines</span>.</h2>
+                    <div class="grid-split">
+                        <div class="narrative-col">
+                            <p class="text-lead">
+                                I didn't start my journey in a dark room full of monitors. I started it on the gym floor, building a community as a fitness content influencer. 
+                                <br><br>
+                                While creating content and launching the SAM Program vitamins, I realized a hard truth: most websites are built by people who understand code, but not conversion.
+                            </p>
+                        </div>
+                        <div class="narrative-col">
+                            <p class="text-lead">
+                                I saw beautiful designs that loaded too slowly to keep an athlete's attention and e-commerce stores that made buying harder than a max-effort deadlift. That’s why I pivoted. I became a web development engineer not just to build websites, but to build growth engines.
+                                <br><br>
+                                Today, at 27, I combine the high-energy psychology of social media with high-performance technical architecture. Zero latency. Maximum impact. Precision results.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="signature">Samy</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section bg-surface">
+            <div class="container">
+                <div class="reveal text-center">
+                    <h2 class="section-title center">Solutions Offered.</h2>
+                    <p class="mb-64">Tailored strategies for modern digital problems.</p>
+                </div>
+                
+                <div class="grid-auto">
+                    <div class="service-card card-service reveal">
+                        <i data-lucide="code-2"></i>
+                        <h3>Web Development</h3>
+                        <p>Bespoke web applications built for scale and speed using the latest frameworks.</p>
+                    </div>
+                    <div class="service-card card-service reveal">
+                        <i data-lucide="palette"></i>
+                        <h3>UI/UX Design</h3>
+                        <p>Minimalist interfaces designed with a focus on user psychology and interaction.</p>
+                    </div>
+                    <div class="service-card card-service reveal">
+                        <i data-lucide="zap"></i>
+                        <h3>Performance Optimization</h3>
+                        <p>Turning slow websites into lightning-fast experiences that rank better and convert higher.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <div class="reveal">
+                    <span class="section-eyebrow">Client Success</span>
+                    <h2 class="section-title">Case Studies & <span class="text-accent">Projects</span>.</h2>
+                    
+                    <div class="filter-nav reveal">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="e-commerce">E-commerce</button>
+                        <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                    </div>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Celeste Project Card -->
+                    <div class="project-card reveal" data-category="ui-ux">
+                        <div class="project-image">
+                            <img src="images/celeste_salon_interior.webp" alt="Minimalist, premium modern salon interior for Celeste Longue Beauty" loading="lazy" width="800" height="600">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Celeste Longue Beauty - Web Platform</h3>
+                            <p class="project-desc">A premium, high-performance web platform designed for a luxury beauty brand. Focused on minimalist aesthetics and ultra-fast user experience.</p>
+                            <a href="case-study.html" class="btn-case-study">
+                                View Case Study <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- SAM Program Project Card -->
+                    <div class="project-card reveal" data-category="e-commerce">
+                        <div class="project-image">
+                            <img src="images/sam-program.webp" alt="SAM Program Vitamin Store - Premium supplements e-commerce" loading="lazy" width="800" height="600">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SAM Program - Vitamin Store</h3>
+                            <p class="project-desc">A high-conversion e-commerce engine for a premium fitness supplement brand. Engineered for lightning-fast checkouts.</p>
+                            <div class="project-footer">
+                                <a href="case-study.html" class="btn-case-study">
+                                    View Case Study <i data-lucide="arrow-right"></i>
+                                </a>
+                                <button class="btn-buy" onclick="addToCart('SAM Program')">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container text-center">
+                <div class="reveal max-w-700">
+                    <h2 class="section-title center">Schedule Your <span class="text-accent">Digital Strategy</span> Session.</h2>
+                    <p class="text-lead mb-48">Ready to transform your digital presence? Select your project focus and let's audit your current strategy.</p>
+                    
+                    <form action="https://formspree.io/f/mkoqbpvo" method="POST" class="contact-form">
+                        <input type="hidden" name="_next" value="success.html">
+                        
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="url" name="website" placeholder="Company Website (e.g., https://example.com)">
+                        </div>
+
+                        <div class="selection-box mb-48">
+                            <p class="question-label">What is your primary project focus?</p>
+                            <div class="form-group-tiles">
+                                <div class="tile">
+                                    <input type="radio" name="project-type" id="type-uiux" value="UI/UX" checked hidden>
+                                    <label for="type-uiux" class="tile-label">
+                                        <i data-lucide="layout"></i>
+                                        <span>UI/UX Design</span>
+                                    </label>
+                                </div>
+                                <div class="tile">
+                                    <input type="radio" name="project-type" id="type-ecommerce" value="E-commerce" hidden>
+                                    <label for="type-ecommerce" class="tile-label">
+                                        <i data-lucide="shopping-cart"></i>
+                                        <span>E-commerce</span>
+                                    </label>
+                                </div>
+                                <div class="tile">
+                                    <input type="radio" name="project-type" id="type-performance" value="Performance" hidden>
+                                    <label for="type-performance" class="tile-label">
+                                        <i data-lucide="zap"></i>
+                                        <span>Performance</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-premium">
+                            Book Strategy Session <i data-lucide="calendar" style="width: 18px; margin-left: 8px; vertical-align: middle;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Samy's Web Development Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-btn" onclick="toggleCart()" aria-label="Close Cart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-items">
+            <!-- Items will be populated by JS -->
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <button class="btn-premium full-width">Checkout Now</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <div id="cursor"></div>
+    <script src="script.js" defer></script>
+</body>
+</html>
